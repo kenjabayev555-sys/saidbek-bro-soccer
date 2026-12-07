@@ -1,0 +1,14 @@
+{
+  "name": "saidbek-bro-soccer-server",
+  "version": "1.0.0",
+  "description": "Authoritative real-time WebSocket multiplayer server for SAIDBEK BRO SOCCER",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test server.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

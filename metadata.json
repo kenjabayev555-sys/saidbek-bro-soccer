@@ -1,0 +1,6 @@
+{
+  "name": "Saidbek Bro Soccer",
+  "description": "Real-time 3D mobile football game with local AI matches, training mode, and authoritative WebSocket 1v1 & friend room multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

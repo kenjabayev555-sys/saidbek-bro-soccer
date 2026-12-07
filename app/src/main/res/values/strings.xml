@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Saidbek Bro Soccer</string>
+    <string name="brand_title">SAIDBEK BRO SOCCER</string>
+    <string name="brand_subtitle">PRO 3D FOOTBALL ARENA</string>
+    <string name="guest_mode_badge">GUEST MODE • NO ACCOUNT REQUIRED</string>
+    <string name="menu_play_online">PLAY ONLINE</string>
+    <string name="menu_create_room">CREATE ROOM</string>
+    <string name="menu_join_room">JOIN ROOM</string>
+    <string name="menu_offline_match">OFFLINE MATCH</string>
+    <string name="menu_training">TRAINING</string>
+    <string name="menu_settings">SETTINGS</string>
+</resources>
